@@ -4,19 +4,26 @@
 
 - [首页](Home)
 - [玩法指南](How-to-Play)
+- [存档、导出与本地设置](Save-and-Settings)
+- [AI 陪跑指南](AI-Companion)
 - [常见问题 FAQ](FAQ)
 
 **机制与设计**
 
 - [机制专题](Gameplay-Systems)
 - [设计手记](Design-Notes)
-- [路线图与更新日志](Roadmap-and-Changelog)
 
 **开发与贡献**
 
 - [快速开始](Getting-Started)
 - [架构说明](Architecture)
 - [开发与贡献](Development-and-Contributing)
+
+**参考资料**
+
+- [内容图鉴：世界由哪些内容构成](Content-Catalog)
+- [术语表](Glossary)
+- [路线图与更新日志](Roadmap-and-Changelog)
 
 **外部链接**
 
